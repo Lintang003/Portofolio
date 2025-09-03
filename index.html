@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Lintang</title>
+
+  <!-- AOS CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Aktifkan Dark Mode -->
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+    }
+  </script>
+
+</head>
+<body class="bg-gray-100 dark:bg-gray-900 font-sans text-gray-800 dark:text-gray-100 transition-colors duration-500">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 w-full bg-black/50 backdrop-blur-md text-white z-50 shadow-sm">
+    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+        <h1 class="font-bold text-lg tracking-wide">My Portfolio</h1>
+        <ul class="flex space-x-6">
+        <li><a href="#about" class="relative group">About
+            <span class="absolute left-0 -bottom-1 w-0 h-0.5 bg-blue-400 transition-all group-hover:w-full"></span>
+        </a></li>
+        <li><a href="#skills" class="relative group">Skills
+            <span class="absolute left-0 -bottom-1 w-0 h-0.5 bg-blue-400 transition-all group-hover:w-full"></span>
+        </a></li>
+        <li><a href="#certificate" class="relative group">Certificate
+            <span class="absolute left-0 -bottom-1 w-0 h-0.5 bg-blue-400 transition-all group-hover:w-full"></span>
+        </a></li>
+        <li><a href="#projects" class="relative group">Projects
+            <span class="absolute left-0 -bottom-1 w-0 h-0.5 bg-blue-400 transition-all group-hover:w-full"></span>
+        </a></li>
+        <li><a href="#contact" class="relative group">Contact
+            <span class="absolute left-0 -bottom-1 w-0 h-0.5 bg-blue-400 transition-all group-hover:w-full"></span>
+        </a></li>
+        </ul>
+    </div>
+    </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="h-screen flex items-center justify-center bg-gradient-to-r from-sky-400 to-indigo-500
+ text-white">
+    <div class="container mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+        
+        <!-- Left: Text -->
+        <div>
+        <h2 class="text-4xl font-bold mb-4">
+        Hi, I'm 
+        <span class="text-white-300 whitespace-nowrap overflow-hidden">
+            Lintang Adi Cahya Ramadhani
+        </span>
+        </h2>
+        <h3 class="text-xl mb-4">
+            Fresh Graduate in <span class="text-yellow-200">Informatics</span>
+        </h3>
+        <p class="mb-6 text-gray-100">
+            I'm passionate about web development and creating impactful web and mobile applications.
+            Eager to kickstart my career in the tech industry and grow by working on real-world projects.
+        </p>
+
+        <!-- Role Badges -->
+        <div class="flex space-x-3 mb-6">
+            <span class="bg-white/90 text-indigo-700 px-4 py-2 rounded-full text-sm font-medium shadow-md">
+            Web Developer
+            </span>
+            <span class="bg-white/90 text-indigo-700 px-4 py-2 rounded-full text-sm font-medium shadow-md">
+            Android Developer
+            </span>
+        </div>
+
+        <!-- Buttons -->
+        <div class="flex space-x-4">
+            <a href="#contact" class="bg-gradient-to-r from-white-400 to-pink-400 text-white-900 px-6 py-3 rounded-lg font-medium shadow-lg hover:opacity-90 transition">
+            Contact Me
+            </a>
+            <a href="#projects" class="border-2 border-white px-6 py-3 rounded-lg font-medium relative overflow-hidden group">
+            <span class="relative z-10 group-hover:text-indigo-700">View Projects</span>
+            <span class="absolute inset-0 bg-white scale-x-0 group-hover:scale-x-100 origin-left transition-transform"></span>
+            </a>
+        </div>
+        </div>
+
+        <!-- Right: Profile Photo -->
+        <div class="flex justify-center">
+        <div class="relative">
+            <div class="absolute inset-0 rounded-full blur-2xl bg-white-500 opacity-70 animate-pulse"></div>
+            <img src="images/profile.jpg" alt="Foto Profil" class="relative w-64 h-64 rounded-full border-4 border-white shadow-lg object-cover">
+        </div>
+        </div>
+
+    </div>
+  </section>
+
+
+  <section id="about" class="min-h-screen flex items-center py-20 bg-gray-50 dark:bg-gray-900 transition-colors duration-500">
+    <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+        
+        <!-- Teks -->
+        <div class="text-justify">
+        <h2 class="text-3xl font-bold mb-6" data-aos="fade-right">About Me</h2>
+        <p class="mb-4" data-aos="fade-right">
+            I am a recent graduate of Yogyakarta University of Technology, majoring in Informatics, with a deep passion for technology. My focus lies in web development, mobile applications, and UI/UX design.
+        </p>
+        <p class="mb-4" data-aos="fade-right">
+            I prioritize quality and user needs in every project, aiming to create applications that not only function well but also provide real value to the wider community. I am comfortable working independently or in teams, and always open to learning new technologies.
+        </p>
+        </div>
+
+        <!-- Foto / ilustrasi -->
+        <div class="flex justify-center md:justify-end" data-aos="fade-left">
+        <img src="images/vector1.png" alt="pict" class="w-74 h-74">
+        </div>
+
+    </div>
+  </section>
+
+  <!-- Certificate Section -->
+  <section id="certificate" class="py-20 bg-gray-50 dark:bg-gray-900 transition-colors duration-500">
+    <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-10 text-gray-800 dark:text-white" data-aos="fade-right">
+        certificate
+        </h2>
+
+        <!-- Grid Sertifikat -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+
+        <!-- Card Sertifikat 1 -->
+        <div class="relative h-full" data-aos="fade-up">
+            <!-- Glow -->
+            <!-- <div class="absolute inset-0 rounded-xl bg-purple-500 opacity-40 blur-2xl"></div> -->
+            <!-- Card -->
+            <div class="relative h-full flex flex-col bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl shadow-lg overflow-hidden transition-transform transform hover:-translate-y-2 hover:shadow-xl">
+            <img src="images/certificate1.png" alt="Sertifikat 1" class="w-full h-60 object-cover">
+            <div class="p-4">
+                <h3 class="text-lg font-semibold text-gray-700 dark:text-white">Application & Use Cases Professional Certification</h3>
+                <p class="text-gray-500 dark:text-gray-300 text-sm">Published by RapidMiner, 2025</p>
+            </div>
+            </div>
+        </div>
+
+        <!-- Card Sertifikat 2 -->
+        <div class="relative h-full" data-aos="fade-up">
+            <!-- <div class="absolute inset-0 rounded-xl bg-purple-500 opacity-40 blur-2xl"></div> -->
+            <div class="relative h-full flex flex-col bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl shadow-lg overflow-hidden transition-transform transform hover:-translate-y-2 hover:shadow-xl">
+            <img src="images/certificate2.png" alt="Sertifikat 2" class="w-full h-60 object-cover">
+            <div class="p-4">
+                <h3 class="text-lg font-semibold text-gray-700 dark:text-white">Data Engineering Professional Certification</h3>
+                <p class="text-gray-500 dark:text-gray-300 text-sm">Published by RapidMiner, 2025</p>
+            </div>
+            </div>
+        </div>
+
+        <!-- Card Sertifikat 3 -->
+        <div class="relative h-full" data-aos="fade-up">
+            <!-- <div class="absolute inset-0 rounded-xl bg-purple-500 opacity-40 blur-2xl"></div> -->
+            <div class="relative h-full flex flex-col bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl shadow-lg overflow-hidden transition-transform transform hover:-translate-y-2 hover:shadow-xl">
+            <img src="images/certificate3.png" alt="Sertifikat 3" class="w-full h-60 object-cover">
+            <div class="p-4">
+                <h3 class="text-lg font-semibold text-gray-700 dark:text-white">Machine Learning Professional Certification</h3>
+                <p class="text-gray-500 dark:text-gray-300 text-sm">Published by RapidMiner, 2025</p>
+            </div>
+            </div>
+        </div>
+
+        </div>
+    </div>
+  </section>
+
+
+
+  <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-gray-50 dark:bg-gray-900 transition-colors duration-500">
+    <div class="container mx-auto px-6">
+        <h2 class="text-3xl font-bold text-center mb-12 text-gray-800 dark:text-white"  data-aos="fade-right">
+        Technical Skills
+        </h2>
+
+        <div class="grid md:grid-cols-3 gap-8">
+        
+        <!-- Card 1 -->
+        <div class="bg-white dark:bg-gray-800 rounded-xl shadow-md p-6" data-aos="fade-up">
+            <div class="flex items-center mb-4">
+            <div class="w-10 h-10 flex items-center justify-center rounded-lg bg-indigo-100 text-indigo-500">
+                <i data-lucide="code" class="w-6 h-6"></i>
+            </div>
+            <h3 class="ml-3 font-semibold text-lg">Programming Languages</h3>
+            </div>
+
+            <!-- Skill -->
+            <div class="mb-4">
+            <div class="flex justify-between text-sm mb-1">
+                <span>JavaScript</span><span>Intermediate</span>
+            </div>
+            <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                <div class="bg-indigo-500 h-2 rounded-full w-1/2"></div>
+            </div>
+            </div>
+
+            <div class="mb-4">
+            <div class="flex justify-between text-sm mb-1">
+                <span>Python</span><span>Advanced</span>
+            </div>
+            <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                <div class="bg-indigo-500 h-2 rounded-full w-4/5"></div>
+            </div>
+            </div>
+
+            <div class="mb-4">
+            <div class="flex justify-between text-sm mb-1">
+                <span>Java</span><span>Intermediate</span>
+            </div>
+            <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                <div class="bg-indigo-500 h-2 rounded-full w-1/2"></div>
+            </div>
+            </div>
+
+            <div>
+            <div class="flex justify-between text-sm mb-1">
+                <span>Kotlin</span><span>Advanced</span>
+            </div>
+            <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                <div class="bg-indigo-500 h-2 rounded-full w-4/5"></div>
+            </div>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-white dark:bg-gray-800 rounded-xl shadow-md p-6" data-aos="fade-up">
+            <div class="flex items-center mb-4">
+            <div class="w-10 h-10 flex items-center justify-center rounded-lg bg-indigo-100 text-indigo-500">
+                <i data-lucide="globe" class="w-6 h-6"></i>
+            </div>
+            <h3 class="ml-3 font-semibold text-lg">Web Development</h3>
+            </div>
+
+            <div class="mb-4">
+            <div class="flex justify-between text-sm mb-1">
+                <span>HTML/CSS</span><span>Advanced</span>
+            </div>
+            <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                <div class="bg-indigo-500 h-2 rounded-full w-4/5"></div>
+            </div>
+            </div>
+
+            <div class="mb-4">
+            <div class="flex justify-between text-sm mb-1">
+                <span>Tailwind CSS</span><span>Intermediate</span>
+            </div>
+            <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                <div class="bg-indigo-500 h-2 rounded-full w-2/3"></div>
+            </div>
+            </div>
+
+            <div class="mb-4">
+            <div class="flex justify-between text-sm mb-1">
+                <span>Laravel</span><span>Intermediate</span>
+            </div>
+            <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                <div class="bg-indigo-500 h-2 rounded-full w-2/3"></div>
+            </div>
+            </div>
+
+            <div>
+            <div class="flex justify-between text-sm mb-1">
+                <span>Node.js</span><span>Beginner</span>
+            </div>
+            <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                <div class="bg-indigo-500 h-2 rounded-full w-1/3"></div>
+            </div>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white dark:bg-gray-800 rounded-xl shadow-md p-6" data-aos="fade-up">
+            <div class="flex items-center mb-4">
+            <div class="w-10 h-10 flex items-center justify-center rounded-lg bg-indigo-100 text-indigo-500">
+                <i data-lucide="database" class="w-6 h-6"></i>
+            </div>
+            <h3 class="ml-3 font-semibold text-lg">Databases & Tools</h3>
+            </div>
+
+            <div class="mb-4">
+            <div class="flex justify-between text-sm mb-1">
+                <span>MongoDB</span><span>Beginner</span>
+            </div>
+            <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                <div class="bg-indigo-500 h-2 rounded-full w-1/3"></div>
+            </div>
+            </div>
+
+            <div class="mb-4">
+            <div class="flex justify-between text-sm mb-1">
+                <span>MySQL</span><span>Intermediate</span>
+            </div>
+            <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                <div class="bg-indigo-500 h-2 rounded-full w-2/3"></div>
+            </div>
+            </div>
+
+            <div>
+            <div class="flex justify-between text-sm mb-1">
+                <span>Git</span><span>Advanced</span>
+            </div>
+            <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2">
+                <div class="bg-indigo-500 h-2 rounded-full w-5/6"></div>
+            </div>
+            </div>
+        </div>
+
+        </div>
+    </div>
+    </section>
+
+    <!-- Lucide Icon Init -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+    lucide.createIcons();
+   </script>
+
+
+  <!-- Projects -->
+  <section id="projects" class="py-20 bg-gray-50 dark:bg-gray-900 transition-colors duration-500">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-bold mb-10 text-center"  data-aos="fade-right">Projects</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Card Project -->
+        <div class="bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden transition-colors duration-500" data-aos="fade-up">
+          <img src="images/Mobile.png" alt="Project 1" class="w-[100px] mx-auto rounded-lg shadow-md">
+          <div class="p-4">
+            <h3 class="font-bold text-xl mb-2">Project 1</h3>
+            <p class="text-gray-600 dark:text-gray-300">Mobile Catering Ordering Application.</p>
+          </div>
+        </div>
+        <div class="bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden transition-colors duration-500" data-aos="fade-up">
+          <img src="images/Admin.png" alt="Project 2" class="w-full">
+          <div class="p-4">
+            <h3 class="font-bold text-xl mb-2">Project 2</h3>
+            <p class="text-gray-600 dark:text-gray-300">Dashboard Admin Catering.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 bg-gray-50 dark:bg-gray-900 transition-colors duration-500">
+    <h2 class="text-3xl font-bold mb-6 text-center text-gray-800 dark:text-white"  data-aos="fade-right">Contact</h2>
+    
+    <div class="relative max-w-lg mx-auto" data-aos="fade-up">
+        <!-- Glow Animasi -->
+        <!-- <div class="absolute inset-0 rounded-lg bg-blue-500 opacity-40 blur-2xl z-0 pointer-events-none"></div> -->
+        
+        <!-- Form -->
+        <form class="relative z-10 bg-white dark:bg-gray-800 p-6 rounded-lg shadow-md transition-colors duration-500">
+        <input type="text" placeholder="Nama" 
+                class="w-full p-3 mb-4 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400 dark:bg-gray-700 dark:text-gray-100">
+        <input type="email" placeholder="Email" 
+                class="w-full p-3 mb-4 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400 dark:bg-gray-700 dark:text-gray-100">
+        <textarea placeholder="Pesan" rows="4" 
+                    class="w-full p-3 mb-4 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400 dark:bg-gray-700 dark:text-gray-100"></textarea>
+        <button class="w-full bg-blue-500 text-white p-3 rounded-lg hover:bg-blue-600 transition">
+            Kirim
+        </button>
+        </form>
+    </div>
+  </section>
+
+  <!-- Sosial Media -->
+  <section id="sosial" class="py-20 bg-gray-50 dark:bg-gray-900 transition-colors duration-500">
+    <div class="container mx-auto text-center">
+        <h2 class="text-2xl font-bold mb-6 text-gray-800 dark:text-white">Follow Me</h2>
+        <div class="flex justify-center space-x-6">
+        
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/lintangadi._" target="_blank" class="hover:scale-110 transition">
+            <svg class="w-8 h-8 text-pink-500 hover:text-pink-600" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9A5.5 5.5 0 0 1 16.5 22h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2Zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9Zm9.25 1.75a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/>
+            </svg>
+        </a>
+
+        <!-- GitHub -->
+        <a href="https://github.com/Lintang003" target="_blank" class="hover:scale-110 transition">
+            <svg class="w-8 h-8 text-gray-800 dark:text-white hover:text-gray-600 dark:hover:text-gray-300" fill="currentColor" viewBox="0 0 24 24">
+            <path fill-rule="evenodd" d="M12 .5a12 12 0 0 0-3.79 23.4c.6.1.82-.26.82-.58v-2.1c-3.34.73-4.04-1.61-4.04-1.61-.55-1.42-1.35-1.8-1.35-1.8-1.1-.75.09-.74.09-.74 1.22.09 1.86 1.26 1.86 1.26 1.08 1.85 2.83 1.31 3.52 1 .11-.79.42-1.32.76-1.62-2.66-.3-5.46-1.34-5.46-5.94 0-1.31.47-2.39 1.25-3.23-.13-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.25 2.87.12 3.17.78.84 1.25 1.92 1.25 3.23 0 4.61-2.81 5.64-5.48 5.94.43.37.81 1.1.81 2.22v3.29c0 .32.22.68.82.57A12 12 0 0 0 12 .5Z" clip-rule="evenodd"/>
+            </svg>
+        </a>
+
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/lintang-adi-cahya-ramadhani" target="_blank" class="hover:scale-110 transition">
+            <svg class="w-8 h-8 text-blue-600 hover:text-blue-700" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M20.45 20.45h-3.55v-5.4c0-1.29-.02-2.95-1.8-2.95-1.8 0-2.08 1.4-2.08 2.85v5.5h-3.55v-11h3.4v1.5h.05c.47-.9 1.63-1.85 3.35-1.85 3.58 0 4.25 2.36 4.25 5.45v5.9ZM5.34 8.93a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14ZM7.12 20.45H3.56v-11h3.56v11ZM22.23 0H1.77C.79 0 0 .78 0 1.75v20.5C0 23.22.79 24 1.77 24h20.46c.97 0 1.77-.78 1.77-1.75V1.75C24 .78 23.21 0 22.23 0Z"/>
+            </svg>
+        </a>
+
+        </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-6 text-center">
+    <p>&copy; 2025 Lintang. All rights reserved.</p>
+  </footer>
+
+  <!-- Script Toggle Tema -->
+  <script>
+    const themeToggle = document.getElementById("theme-toggle");
+    const html = document.documentElement;
+
+    themeToggle.addEventListener("click", () => {
+      if (html.classList.contains("dark")) {
+        html.classList.remove("dark");
+        themeToggle.textContent = "🌙";
+        localStorage.setItem("theme", "light");
+      } else {
+        html.classList.add("dark");
+        themeToggle.textContent = "☀️";
+        localStorage.setItem("theme", "dark");
+      }
+    });
+
+    // Set default sesuai preferensi user sebelumnya
+    if (localStorage.getItem("theme") === "dark") {
+      html.classList.add("dark");
+      themeToggle.textContent = "☀️";
+    }
+  </script>
+
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+
+  <style>
+  .dark, body {
+    transition: background-color 0.5s, color 0.5s;
+  }
+  </style>
+
+</body>
+</html>
