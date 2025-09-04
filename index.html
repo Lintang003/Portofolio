@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" class="overflow-x-hidden">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -19,43 +19,53 @@
   </script>
 
 </head>
-<body class="bg-gray-100 dark:bg-gray-900 font-sans text-gray-800 dark:text-gray-100 transition-colors duration-500">
+<body class="overflow-x-hidden">
 
   <!-- Navbar -->
   <nav class="fixed top-0 w-full bg-black/50 backdrop-blur-md text-white z-50 shadow-sm">
-    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
-        <h1 class="font-bold text-lg tracking-wide">My Portfolio</h1>
-        <ul class="flex space-x-6">
-        <li><a href="#about" class="relative group">About
-            <span class="absolute left-0 -bottom-1 w-0 h-0.5 bg-blue-400 transition-all group-hover:w-full"></span>
-        </a></li>
-        <li><a href="#skills" class="relative group">Skills
-            <span class="absolute left-0 -bottom-1 w-0 h-0.5 bg-blue-400 transition-all group-hover:w-full"></span>
-        </a></li>
-        <li><a href="#certificate" class="relative group">Certificate
-            <span class="absolute left-0 -bottom-1 w-0 h-0.5 bg-blue-400 transition-all group-hover:w-full"></span>
-        </a></li>
-        <li><a href="#projects" class="relative group">Projects
-            <span class="absolute left-0 -bottom-1 w-0 h-0.5 bg-blue-400 transition-all group-hover:w-full"></span>
-        </a></li>
-        <li><a href="#contact" class="relative group">Contact
-            <span class="absolute left-0 -bottom-1 w-0 h-0.5 bg-blue-400 transition-all group-hover:w-full"></span>
-        </a></li>
-        </ul>
-    </div>
-    </nav>
+  <div class="w-full max-w-6xl mx-auto px-4 sm:px-6 py-4 flex justify-between items-center">
+    <h1 class="font-bold text-lg">Portfolio</h1>
+
+    <!-- Tombol Hamburger (Mobile) -->
+    <button id="menu-btn" class="lg:hidden focus:outline-none">
+      ☰
+    </button>
+
+    <!-- Menu Desktop -->
+    <ul class="hidden lg:flex space-x-6">
+      <li><a href="#about" class="hover:text-yellow-400">About</a></li>
+      <li><a href="#skills" class="hover:text-yellow-400">Skills</a></li>
+      <li><a href="#projects" class="hover:text-yellow-400">Projects</a></li>
+      <li><a href="#contact" class="hover:text-yellow-400">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Overlay + Drawer -->
+<div id="overlay" class="hidden fixed inset-0 bg-black/50 backdrop-blur-sm z-40"></div>
+
+<div id="mobile-menu" class="hidden fixed top-0 right-0 w-3/4 max-w-sm h-auto 
+  bg-black/50 backdrop-blur-md text-white shadow-xl p-6 
+  rounded-l-2xl transition-transform transform translate-x-full z-50">
+  <ul class="space-y-6 text-lg" data-aos="fade-up">
+    <li><a href="#about" class="hover:text-yellow-400">About</a></li>
+    <li><a href="#skills" class="hover:text-yellow-400">Skills</a></li>
+    <li><a href="#projects" class="hover:text-yellow-400">Projects</a></li>
+    <li><a href="#contact" class="hover:text-yellow-400">Contact</a></li>
+  </ul>
+</div>
 
   <!-- Hero Section -->
-  <section id="home" class="h-screen flex items-center justify-center bg-gradient-to-r from-sky-400 to-indigo-500
- text-white">
-    <div class="container mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+  <section id="home" class="h-screen flex items-center justify-center bg-gradient-to-r from-sky-400 to-indigo-500 text-white">
+  <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-10 items-center text-center md:text-left">
         
         <!-- Left: Text -->
         <div>
-        <h2 class="text-4xl font-bold mb-4">
-        Hi, I'm 
-        <span class="text-white-300 whitespace-nowrap overflow-hidden">
+        <h2 class="text-4xl font-bold mb-4 text-yellow-200">
+            Hi, I'm 
+        <span class="text-white">
             Lintang Adi Cahya Ramadhani
+        </span>
         </span>
         </h2>
         <h3 class="text-xl mb-4">
@@ -409,29 +419,31 @@
     <p>&copy; 2025 Lintang. All rights reserved.</p>
   </footer>
 
-  <!-- Script Toggle Tema -->
   <script>
-    const themeToggle = document.getElementById("theme-toggle");
-    const html = document.documentElement;
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const overlay = document.getElementById('overlay');
 
-    themeToggle.addEventListener("click", () => {
-      if (html.classList.contains("dark")) {
-        html.classList.remove("dark");
-        themeToggle.textContent = "🌙";
-        localStorage.setItem("theme", "light");
-      } else {
-        html.classList.add("dark");
-        themeToggle.textContent = "☀️";
-        localStorage.setItem("theme", "dark");
-      }
+    // Buka drawer
+    menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.remove('hidden', 'translate-x-full');
+        overlay.classList.remove('hidden');
+        setTimeout(() => {
+        mobileMenu.classList.add('translate-x-0');
+        }, 10);
     });
 
-    // Set default sesuai preferensi user sebelumnya
-    if (localStorage.getItem("theme") === "dark") {
-      html.classList.add("dark");
-      themeToggle.textContent = "☀️";
-    }
+    // Tutup drawer saat klik overlay
+    overlay.addEventListener('click', () => {
+        mobileMenu.classList.remove('translate-x-0');
+        mobileMenu.classList.add('translate-x-full');
+        setTimeout(() => {
+        mobileMenu.classList.add('hidden');
+        overlay.classList.add('hidden');
+        }, 300); // sesuai durasi animasi
+    });
   </script>
+
 
   <!-- AOS JS -->
   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
